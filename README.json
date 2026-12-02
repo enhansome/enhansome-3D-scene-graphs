@@ -96,7 +96,7 @@
             "id": 619569665,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-02-03T15:40:44Z",
+            "last_commit": "2026-12-02T06:24:08Z",
             "open_issues": 0,
             "owner": "sayands",
             "repo": "sgaligner",
@@ -124,7 +124,7 @@
             "open_issues": 24,
             "owner": "concept-graphs",
             "repo": "concept-graphs",
-            "stars": 1000,
+            "stars": 1001,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -264,7 +264,7 @@
             "open_issues": 11,
             "owner": "MIT-SPARK",
             "repo": "Clio",
-            "stars": 269,
+            "stars": 271,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -656,7 +656,7 @@
             "open_issues": 10,
             "owner": "Howardkhh",
             "repo": "FROSS",
-            "stars": 47,
+            "stars": 48,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -740,7 +740,7 @@
             "open_issues": 1,
             "owner": "MIT-SPARK",
             "repo": "DAAAM",
-            "stars": 558,
+            "stars": 559,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -1191,7 +1191,7 @@
             "open_issues": 27,
             "owner": "MIT-SPARK",
             "repo": "Hydra",
-            "stars": 1210,
+            "stars": 1212,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -1212,7 +1212,7 @@
             "open_issues": 1,
             "owner": "snt-arg",
             "repo": "lidar_situational_graphs",
-            "stars": 331,
+            "stars": 330,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -1352,7 +1352,7 @@
             "id": 619569665,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-02-03T15:40:44Z",
+            "last_commit": "2026-12-02T06:24:08Z",
             "open_issues": 0,
             "owner": "sayands",
             "repo": "sgaligner",
@@ -1380,7 +1380,7 @@
             "open_issues": 27,
             "owner": "MIT-SPARK",
             "repo": "Hydra",
-            "stars": 1210,
+            "stars": 1212,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -1448,7 +1448,7 @@
             "open_issues": 24,
             "owner": "concept-graphs",
             "repo": "concept-graphs",
-            "stars": 1000,
+            "stars": 1001,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -1637,7 +1637,7 @@
             "open_issues": 11,
             "owner": "MIT-SPARK",
             "repo": "Clio",
-            "stars": 269,
+            "stars": 271,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -2261,7 +2261,7 @@
             "open_issues": 10,
             "owner": "Howardkhh",
             "repo": "FROSS",
-            "stars": 47,
+            "stars": 48,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -2505,7 +2505,7 @@
             "open_issues": 1,
             "owner": "MIT-SPARK",
             "repo": "DAAAM",
-            "stars": 558,
+            "stars": 559,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -2722,7 +2722,7 @@
             "open_issues": 0,
             "owner": "DmblnNicole",
             "repo": "sg2loc",
-            "stars": 13,
+            "stars": 14,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -2830,7 +2830,7 @@
             "open_issues": 27,
             "owner": "MIT-SPARK",
             "repo": "Hydra",
-            "stars": 1210,
+            "stars": 1212,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -2910,7 +2910,7 @@
             "id": 1385650792,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-18T20:05:30Z",
+            "last_commit": "2026-12-01T09:20:50Z",
             "open_issues": 0,
             "owner": "IacopomC",
             "repo": "kairos",
@@ -3025,7 +3025,7 @@
             "open_issues": 1,
             "owner": "snt-arg",
             "repo": "lidar_situational_graphs",
-            "stars": 331,
+            "stars": 330,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -3535,7 +3535,7 @@
             "open_issues": 24,
             "owner": "concept-graphs",
             "repo": "concept-graphs",
-            "stars": 1000,
+            "stars": 1001,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -3808,7 +3808,7 @@
             "id": 1385650792,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-18T20:05:30Z",
+            "last_commit": "2026-12-01T09:20:50Z",
             "open_issues": 0,
             "owner": "IacopomC",
             "repo": "kairos",
@@ -4019,7 +4019,7 @@
             "open_issues": 10,
             "owner": "Howardkhh",
             "repo": "FROSS",
-            "stars": 47,
+            "stars": 48,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -4071,7 +4071,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:04:59.043Z",
+    "last_updated": "2026-12-02T13:14:44.146Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome 3D Scene Graphs: a curated list of 3D scene graph generation and related resources! Now with a companion website to explore the literature!",
@@ -4080,10 +4080,10 @@
       "language": "TypeScript",
       "license": "MIT",
       "last_commit": "2026-11-13T15:04:40Z",
-      "open_issues": 1,
+      "open_issues": 2,
       "owner": "dennisrotondi",
       "repo": "awesome-3D-scene-graphs",
-      "stars": 185,
+      "stars": 187,
       "topics": [
         "3d-scene-graph",
         "3d-scene-understanding",
