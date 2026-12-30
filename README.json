@@ -208,7 +208,7 @@
             "open_issues": 26,
             "owner": "concept-graphs",
             "repo": "concept-graphs",
-            "stars": 1011,
+            "stars": 1012,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -691,7 +691,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-12-07T14:01:16Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "aalto-intelligent-robotics",
             "repo": "REACT",
             "stars": 17,
@@ -1047,7 +1047,7 @@
             "open_issues": 1,
             "owner": "MIT-SPARK",
             "repo": "DAAAM",
-            "stars": 563,
+            "stars": 564,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -1089,7 +1089,7 @@
             "open_issues": 1,
             "owner": "ylwhxht",
             "repo": "MSGNav",
-            "stars": 89,
+            "stars": 88,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -2127,7 +2127,7 @@
             "open_issues": 0,
             "owner": "scene-graph",
             "repo": "OmniSG",
-            "stars": 10,
+            "stars": 11,
             "topics": []
           },
           "first_seen": "2026-12-30T04:01:01.175Z"
@@ -2354,7 +2354,7 @@
             "id": 489133187,
             "language": "C++",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-12-24T02:59:17Z",
+            "last_commit": "2026-12-30T16:53:10Z",
             "open_issues": 27,
             "owner": "MIT-SPARK",
             "repo": "Hydra",
@@ -2606,7 +2606,7 @@
             "id": 489133187,
             "language": "C++",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-12-24T02:59:17Z",
+            "last_commit": "2026-12-30T16:53:10Z",
             "open_issues": 27,
             "owner": "MIT-SPARK",
             "repo": "Hydra",
@@ -2768,7 +2768,7 @@
             "open_issues": 26,
             "owner": "concept-graphs",
             "repo": "concept-graphs",
-            "stars": 1011,
+            "stars": 1012,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -2831,7 +2831,7 @@
             "open_issues": 7,
             "owner": "Jingkang50",
             "repo": "PSG4D",
-            "stars": 124,
+            "stars": 123,
             "topics": []
           },
           "first_seen": "2026-12-30T04:01:01.175Z"
@@ -3834,7 +3834,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-12-07T14:01:16Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "aalto-intelligent-robotics",
             "repo": "REACT",
             "stars": 17,
@@ -4591,7 +4591,7 @@
             "open_issues": 1,
             "owner": "ylwhxht",
             "repo": "MSGNav",
-            "stars": 89,
+            "stars": 88,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -4633,7 +4633,7 @@
             "open_issues": 1,
             "owner": "MIT-SPARK",
             "repo": "DAAAM",
-            "stars": 563,
+            "stars": 564,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -5612,7 +5612,7 @@
             "id": 489133187,
             "language": "C++",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-12-24T02:59:17Z",
+            "last_commit": "2026-12-30T16:53:10Z",
             "open_issues": 27,
             "owner": "MIT-SPARK",
             "repo": "Hydra",
@@ -6267,7 +6267,7 @@
             "open_issues": 0,
             "owner": "scene-graph",
             "repo": "OmniSG",
-            "stars": 10,
+            "stars": 11,
             "topics": []
           },
           "first_seen": "2026-12-30T04:01:01.175Z"
@@ -6949,7 +6949,7 @@
             "open_issues": 1,
             "owner": "ylwhxht",
             "repo": "MSGNav",
-            "stars": 89,
+            "stars": 88,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -7519,7 +7519,7 @@
             "open_issues": 26,
             "owner": "concept-graphs",
             "repo": "concept-graphs",
-            "stars": 1011,
+            "stars": 1012,
             "topics": []
           },
           "first_seen": "2026-08-29T00:05:52.074Z"
@@ -8570,7 +8570,7 @@
             "open_issues": 7,
             "owner": "Jingkang50",
             "repo": "PSG4D",
-            "stars": 124,
+            "stars": 123,
             "topics": []
           },
           "first_seen": "2026-12-30T04:01:01.175Z"
@@ -9205,7 +9205,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-30T04:01:01.175Z",
+    "last_updated": "2026-12-30T21:37:33.985Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome 3D Scene Graphs: a curated list of 3D scene graph generation and related resources! Now with a companion website to explore the literature!",
@@ -9217,7 +9217,7 @@
       "open_issues": 0,
       "owner": "dennisrotondi",
       "repo": "awesome-3D-scene-graphs",
-      "stars": 194,
+      "stars": 193,
       "topics": [
         "3d-scene-graph",
         "3d-scene-understanding",
