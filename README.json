@@ -691,7 +691,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-12-07T14:01:16Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "aalto-intelligent-robotics",
             "repo": "REACT",
             "stars": 17,
@@ -1044,7 +1044,7 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-09-21T15:12:17Z",
-            "open_issues": 1,
+            "open_issues": 3,
             "owner": "MIT-SPARK",
             "repo": "DAAAM",
             "stars": 564,
@@ -1714,7 +1714,7 @@
             "open_issues": 6,
             "owner": "superxslam",
             "repo": "SuperMap",
-            "stars": 427,
+            "stars": 428,
             "topics": []
           },
           "first_seen": "2026-12-30T04:01:01.175Z"
@@ -1839,7 +1839,7 @@
             "id": 1510286082,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-31T15:59:21Z",
+            "last_commit": "2027-01-01T21:42:02Z",
             "open_issues": 0,
             "owner": "WilliamQiuzy",
             "repo": "ROSE",
@@ -2248,7 +2248,7 @@
             "language": null,
             "license": "BSD-2-Clause",
             "last_commit": "2021-01-30T22:12:14Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "MIT-SPARK",
             "repo": "Kimera",
             "stars": 2154,
@@ -2355,7 +2355,7 @@
             "language": "C++",
             "license": "BSD-2-Clause",
             "last_commit": "2026-12-31T17:39:06Z",
-            "open_issues": 29,
+            "open_issues": 30,
             "owner": "MIT-SPARK",
             "repo": "Hydra",
             "stars": 1229,
@@ -2607,7 +2607,7 @@
             "language": "C++",
             "license": "BSD-2-Clause",
             "last_commit": "2026-12-31T17:39:06Z",
-            "open_issues": 29,
+            "open_issues": 30,
             "owner": "MIT-SPARK",
             "repo": "Hydra",
             "stars": 1229,
@@ -3834,7 +3834,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-12-07T14:01:16Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "aalto-intelligent-robotics",
             "repo": "REACT",
             "stars": 17,
@@ -3904,7 +3904,7 @@
             "open_issues": 35,
             "owner": "bagh2178",
             "repo": "UniGoal",
-            "stars": 403,
+            "stars": 404,
             "topics": [
               "3d-scene-graph",
               "cvpr2025",
@@ -4323,7 +4323,7 @@
             "open_issues": 9,
             "owner": "HorizonRobotics",
             "repo": "HoloAgent",
-            "stars": 458,
+            "stars": 459,
             "topics": [
               "embodied-agent",
               "robotic"
@@ -4630,7 +4630,7 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-09-21T15:12:17Z",
-            "open_issues": 1,
+            "open_issues": 3,
             "owner": "MIT-SPARK",
             "repo": "DAAAM",
             "stars": 564,
@@ -5613,7 +5613,7 @@
             "language": "C++",
             "license": "BSD-2-Clause",
             "last_commit": "2026-12-31T17:39:06Z",
-            "open_issues": 29,
+            "open_issues": 30,
             "owner": "MIT-SPARK",
             "repo": "Hydra",
             "stars": 1229,
@@ -5682,7 +5682,7 @@
             "open_issues": 6,
             "owner": "superxslam",
             "repo": "SuperMap",
-            "stars": 427,
+            "stars": 428,
             "topics": []
           },
           "first_seen": "2026-12-30T04:01:01.175Z"
@@ -5909,7 +5909,7 @@
             "id": 1510286082,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-31T15:59:21Z",
+            "last_commit": "2027-01-01T21:42:02Z",
             "open_issues": 0,
             "owner": "WilliamQiuzy",
             "repo": "ROSE",
@@ -6242,7 +6242,7 @@
             "id": 1228211083,
             "language": "C++",
             "license": null,
-            "last_commit": "2026-12-29T15:25:36Z",
+            "last_commit": "2027-01-01T10:34:54Z",
             "open_issues": 0,
             "owner": "robocomp",
             "repo": "active_inference",
@@ -6653,7 +6653,7 @@
             "open_issues": 35,
             "owner": "bagh2178",
             "repo": "UniGoal",
-            "stars": 403,
+            "stars": 404,
             "topics": [
               "3d-scene-graph",
               "cvpr2025",
@@ -6878,7 +6878,7 @@
             "open_issues": 9,
             "owner": "HorizonRobotics",
             "repo": "HoloAgent",
-            "stars": 458,
+            "stars": 459,
             "topics": [
               "embodied-agent",
               "robotic"
@@ -7248,7 +7248,7 @@
             "open_issues": 6,
             "owner": "superxslam",
             "repo": "SuperMap",
-            "stars": 427,
+            "stars": 428,
             "topics": []
           },
           "first_seen": "2026-12-30T04:01:01.175Z"
@@ -9184,7 +9184,7 @@
             "open_issues": 10,
             "owner": "scene-graph",
             "repo": "Awesome-Scene-Graph-Generation",
-            "stars": 735,
+            "stars": 736,
             "topics": [
               "3d-scene-graph",
               "dynamic-scene-graph",
@@ -9205,7 +9205,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-31T21:30:13.748Z",
+    "last_updated": "2027-01-01T21:48:27.633Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome 3D Scene Graphs: a curated list of 3D scene graph generation and related resources! Now with a companion website to explore the literature!",
